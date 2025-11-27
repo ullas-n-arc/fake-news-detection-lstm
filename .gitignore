@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (users should download separately)
+data/*.csv
+
+# Model files (generated during training)
+models/lstm_text_clf/*.keras
+models/lstm_text_clf/*.pickle
+models/lstm_text_clf/*.json
+
+# Output files
+*.png
+*.json
+!package.json
+
+# Temporary files
+*.tmp
+*.log
